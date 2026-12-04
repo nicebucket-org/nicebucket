@@ -3,7 +3,7 @@ updates:
   - package-ecosystem: "cargo"
     directory: "/src-tauri"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     groups:
       cargo-non-major:
         patterns:
@@ -15,7 +15,7 @@ updates:
   - package-ecosystem: "bun"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     groups:
       bun-non-major:
         patterns:
